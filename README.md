@@ -8,6 +8,6 @@
 * **Работа с данными:** обработка каталога, операций и пользовательских сценариев
 
 ## Как запустить
-1. Склонируйте репозиторий:
+1. Скопируйте репозиторий:
    ```bash
    git clone [https://github.com/Fait23/SteamLite-SIW1.git](https://github.com/Fait23/SteamLite-SIW1.git)
