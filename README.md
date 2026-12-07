@@ -1,6 +1,6 @@
 # SteamLite-SIW1
 
-Учебный проект «Steam Lite» (на базе работы SIW1) — разработка архитектуры и логики приложения на Java[span_6](start_span)[span_6](end_span).
+Учебный проект «Steam Lite» (на базе работы SIW1) — разработка архитектуры и логики приложения на Java(start_span)(end_span).
 
 ## Основные возможности и технологии
 * **Язык и стек:** Java (ООП, коллекции, работа с данными и структурами проекта)[span_7](start_span)[span_7](end_span)[span_8](start_span)[span_8](end_span)
